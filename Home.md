@@ -13,14 +13,16 @@
   * bin 相关用到的可执行文件
   * init.d 启动脚本。其实是一个软链接
   * install.sh 模块本身解压之后要运行的安装脚本
-  * scripts http 界面配置需要用到的网页配置相关脚本
-    * adm_config.sh 路由器 http server 服务的配置脚本
-    * adm_uninstall.sh 卸载
+  * uninstall.sh 模块本身卸载要运行的卸载脚本
+  * scripts web界面配置需要用到的网页配置相关脚本
+    * adm_config.sh 插件模块的配置脚本
+    * adm_status.sh 插件模块状态获取脚本
   * webs
-    * Module_adm.asp 路由器配置界面，软件中心要带上它，以实现模块界面的安装。用户才可以点开配置界面安装模块本身。
-* build.sh 模块生成脚本
-* config.json.js 当前项目在线版本号，通过跨域调用来获得此版本
-* version 版本信息文件，模块安装依赖此版本信息
+    * Module_adm.asp web配置界面，软件中心要带上它，以实现模块界面的安装。用户才可以点开配置界面设置模块本身。
+  * version 版本信息文件，模块安装依赖此版本信息
+* build.sh 模块打包生成脚本
+* config.json.js 当前项目在线版本号，通过跨域调用来获得此版本（非在线插件模块无用）
+* version 版本信息文件（非在线插件模块无用）
 
 -----------------------------
 # API v1.1
